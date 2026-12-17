@@ -1,2 +1,3 @@
+# Static dashboard: publish the repository root directly, with no build command.
 [build]
   publish = "."

@@ -1,0 +1,71 @@
+{
+  "updated": "2026-12-20",
+  "jobs": [
+    {
+      "employer": "TU Munich",
+      "role": "PhD – Plant–Microbe Interactions and Network Biology",
+      "deadline": "2027-01-15",
+      "url": "https://jobs.tum.de/stellen/128-promotionsstelle-in-pflanzen-mikroben-interaktionen-und-netzwerkbiologie-mwd?lang=en",
+      "level": "PhD",
+      "detail": "TUM-2026-00128",
+      "small": false,
+      "country": "Germany",
+      "sector": "Academic"
+    },
+    {
+      "employer": "Max Planck Institute for Plant Breeding Research",
+      "role": "7 funded PhD positions in computational and experimental plant sciences",
+      "deadline": "2027-01-05",
+      "url": "https://www.mpipz.mpg.de/imprs-2027",
+      "level": "PhD",
+      "detail": "Cologne · IMPRS 2027",
+      "small": false,
+      "country": "Germany",
+      "sector": "Academic"
+    },
+    {
+      "employer": "TU Munich",
+      "role": "Master’s thesis – Web dashboard for image-based plant phenotyping",
+      "deadline": "",
+      "url": "https://portal.mytum.de/schwarzesbrett/hiwi_stellen/NewsArticle_20260826_140850",
+      "level": "MSc",
+      "detail": "Straubing · Also open to bachelor’s students. August 2026 notice. Confirm availability.",
+      "small": false,
+      "country": "Germany",
+      "sector": "Academic"
+    },
+    {
+      "employer": "University of Potsdam / HPI",
+      "role": "Master’s thesis – Multivariate TransferGWAS on plant images",
+      "deadline": "",
+      "url": "https://www.uni-potsdam.de/fileadmin/projects/ppp/Dokumente/Ausschreibungen/Master/Master_thesis_offer_Bioinformatics.pdf",
+      "level": "MSc",
+      "detail": "Potsdam · Confirm availability with the supervisors.",
+      "small": false,
+      "country": "Germany",
+      "sector": "Academic"
+    },
+    {
+      "employer": "Growy",
+      "role": "Biology internship – Vertical farming (2 places)",
+      "deadline": "",
+      "url": "https://growy.recruitee.com/o/biology-internship-1",
+      "level": "Internship",
+      "detail": "Amsterdam · February or March 2027. Enrolment at a Dutch university required.",
+      "small": true,
+      "country": "Netherlands",
+      "sector": "Industry"
+    },
+    {
+      "employer": "Floronics",
+      "role": "Field Biologist / Agricultural Scientist – Photosynthesis imaging",
+      "deadline": "",
+      "url": "https://floronics.eu/careers",
+      "level": "Job",
+      "detail": "Bonn, Remagen and Lower Saxony · 32 h/week from February 2027 · German required.",
+      "small": true,
+      "country": "Germany",
+      "sector": "Industry"
+    }
+  ]
+}

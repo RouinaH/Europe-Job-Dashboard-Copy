@@ -8,7 +8,7 @@
 #rows tr[class^="vacancy-"] td,#rows tr[class^="vacancy-"] small,#rows tr[class^="vacancy-"] a,#rows tr[class^="vacancy-"] select,#rows tr[class^="vacancy-"] textarea{color:inherit}
 #rows tr[class^="vacancy-"] select option{color:#111111}footer{font-size:12px;color:#607185;margin-top:16px}dialog{border:1px solid #cbd6e1;border-radius:12px;max-width:95vw;width:450px}dialog input,dialog select{width:100%;margin:5px 0 12px} @media(max-width:600px){main{padding:14px}h1{font-size:25px}}</style><main><header><small>CAREER WORKSPACE / EUROPE</small><h1>Job application tracker</h1><p>Academic & industry opportunities · Updated shortlist: <span id="lastUpdate"></span></p></header><div class="stats" id="stats"></div><div class="tools"><input id="q" type="search" placeholder="Search employer, role or country"><select id="type"><option>All sectors</option><option>Academic</option><option>Industry</option></select><select id="status"><option>All statuses</option></select><select id="sort"><option value="date">Deadline ↑</option><option value="fit">Fit ↓</option><option value="name">Employer A–Z</option></select><button id="add">+ Add vacancy</button><button id="export">Export CSV</button><button id="backup">Backup JSON</button><button id="restore">Import backup</button><input type="file" id="file" accept=".json" hidden></div><div class="status-legend" aria-label="Vacancy text colors"><span class="submitted">Applied / submitted</span><span class="closed">Expired without application / skipped</span><span class="open">Open / deadline unconfirmed</span></div><div class="wrap"><table><thead><tr><th>Deadline</th><th>Employer / position</th><th>Country</th><th>Fit / 10</th><th>Application</th><th>Status</th><th>Notes</th></tr></thead><tbody id="rows"></tbody></table></div><footer>Vacancy dates and links are inherited from the shortlist, not newly verified. Unknown deadlines are listed last. Fit scores are subjective. Changes stay in this browser; export a backup to transfer them. New published vacancies will appear here after the site is redeployed. Past deadlines are retained for application history.</footer></main><dialog id="modal"><form id="newjob"><h2>Add vacancy</h2><label>Employer<input name="employer" required></label><label>Position<input name="role" required></label><label>Country<input name="country" required></label><label>Sector<select name="sector"><option>Academic</option><option>Industry</option></select></label><label>Deadline<input name="deadline" type="date"></label><label>Fit / 10<input name="fit" type="number" min="0" max="10" step="0.1" value="8"></label><label>Application URL<input name="url" type="url" required></label><button>Save vacancy</button> <button type="button" onclick="modal.close()">Cancel</button></form></dialog><script type="application/json" id="jobData">
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "jobs": [
     {
       "id": "1",
@@ -291,7 +291,7 @@
       "deadline": "",
       "fit": 9,
       "url": "https://jobs.kws.com/job/Einbeck-Scientist-Quantitative-Genetics-%28mfd%29-Sugarbeet-and-Cereals-Lowe/1461305333/",
-      "focus": "Einbeck; crop genetics",
+      "focus": "Einbeck; official vacancy ID 17076; permanent full-time; sugar beet and cereal predictive breeding, biostatistics and quantitative genetics; posting date and deadline unconfirmed.",
       "sector": "Industry",
       "status": "Unconfirmed",
       "notes": ""

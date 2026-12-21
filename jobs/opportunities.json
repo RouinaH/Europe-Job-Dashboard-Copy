@@ -1,6 +1,39 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "jobs": [
+    {
+      "employer": "Medical University of Vienna",
+      "role": "Postdoc – Computational Immunology of the Gut–Liver Axis",
+      "country": "Austria",
+      "deadline": "2027-01-06",
+      "url": "https://www.fwf.ac.at/aktuelles/jobboerse/jobdetail/postdoctoral-researcher-computational-immunology-of-the-gut-liver-axis-m-f-d",
+      "sector": "Academic",
+      "level": "Job",
+      "small": false,
+      "detail": "Vienna · March 2027 start. Relevant PhD completed or near completion, omics analysis and R or Python. Single-cell and spatial transcriptomics."
+    },
+    {
+      "employer": "University of Dundee",
+      "role": "Funded PhD – Plant temperature responses and molecular regulation of PIF7",
+      "country": "United Kingdom",
+      "deadline": "2027-01-22",
+      "url": "https://www.dundee.ac.uk/phds/opportunities/decoding-plant-temperature-responses-molecular-regulation-pif7",
+      "sector": "Academic",
+      "level": "PhD",
+      "small": false,
+      "detail": "Dundee · Four years from September 2027. UK Home fee status required. Relevant honours or master’s equivalent. Annual stipend £22,797."
+    },
+    {
+      "employer": "KWS",
+      "role": "Paid internship – Cereal breeding",
+      "country": "Germany",
+      "deadline": "2027-01-31",
+      "url": "https://jobs.kws.com/job/Bergen-Internship-Breeding-Cereals-%28mfd%29-Lowe/1462445833/",
+      "sector": "Industry",
+      "level": "Internship",
+      "small": false,
+      "detail": "Bergen-Wohlde · May–September 2027. Bachelor’s or master’s students in agriculture, horticulture or related fields. Good English and basic German required."
+    },
     {
       "employer": "TU Munich",
       "role": "PhD – Plant–Microbe Interactions and Network Biology",

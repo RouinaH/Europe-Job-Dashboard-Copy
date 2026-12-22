@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "jobs": [
+    {
+      "employer": "Leibniz Institute for Horticultural Sciences (IGZ)",
+      "role": "Funded PhD – Microbiome-informed crop breeding and bioinoculants",
+      "country": "Germany",
+      "deadline": "2027-01-03",
+      "url": "https://igzev.de/en/career/jobs/detail/2411/2026-12-08-wissenschaftlicher-mitarbeiter-doktorand-wmdiv-im-bereich-mikrobiom-basierte-pflanzenzuechtung-und-bioinokulanzien-ke",
+      "sector": "Academic",
+      "level": "PhD",
+      "small": false,
+      "detail": "Großbeeren · 1 Feb 2027–31 Jan 2030 · 65% TV-L up to E13 · Relevant master's or diploma qualifying for doctoral studies. Ref. 19/2026/2."
+    },
     {
       "employer": "Medical University of Vienna",
       "role": "Postdoc – Computational Immunology of the Gut–Liver Axis",

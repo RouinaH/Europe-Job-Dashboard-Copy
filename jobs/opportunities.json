@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "jobs": [
+    {
+      "employer": "University of York and partners",
+      "role": "Funded PhD programme – Plant BioDesign",
+      "country": "United Kingdom",
+      "deadline": "2027-01-12",
+      "url": "https://plantbiodesign.york.ac.uk/programme-info/how-to-apply",
+      "sector": "Academic",
+      "level": "PhD",
+      "small": false,
+      "detail": "York, Cambridge, Bristol or John Innes Centre · Four years from autumn 2027 · UK home fee status only · Relevant science or mathematics background · Apply for up to two projects by 23:59 GMT."
+    },
     {
       "employer": "Leibniz Institute for Horticultural Sciences (IGZ)",
       "role": "Funded PhD – Microbiome-informed crop breeding and bioinoculants",

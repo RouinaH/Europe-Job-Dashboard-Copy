@@ -8,7 +8,7 @@
 #rows tr[class^="vacancy-"] td,#rows tr[class^="vacancy-"] small,#rows tr[class^="vacancy-"] a,#rows tr[class^="vacancy-"] select,#rows tr[class^="vacancy-"] textarea{color:inherit}
 #rows tr[class^="vacancy-"] select option{color:#111111}footer{font-size:12px;color:#607185;margin-top:16px}dialog{border:1px solid #cbd6e1;border-radius:12px;max-width:95vw;width:450px}dialog input,dialog select{width:100%;margin:5px 0 12px} @media(max-width:600px){main{padding:14px}h1{font-size:25px}}</style><main><header><small>CAREER WORKSPACE / EUROPE</small><h1>Job application tracker</h1><p>Academic & industry opportunities · Updated shortlist: <span id="lastUpdate"></span></p></header><div class="stats" id="stats"></div><div class="tools"><input id="q" type="search" placeholder="Search employer, role or country"><select id="type"><option>All sectors</option><option>Academic</option><option>Industry</option></select><select id="status"><option>All statuses</option></select><select id="sort"><option value="date">Deadline ↑</option><option value="fit">Fit ↓</option><option value="name">Employer A–Z</option></select><button id="add">+ Add vacancy</button><button id="export">Export CSV</button><button id="backup">Backup JSON</button><button id="restore">Import backup</button><input type="file" id="file" accept=".json" hidden></div><div class="status-legend" aria-label="Vacancy text colors"><span class="submitted">Applied / submitted</span><span class="closed">Expired without application / skipped</span><span class="open">Open / deadline unconfirmed</span></div><div class="wrap"><table><thead><tr><th>Deadline</th><th>Employer / position</th><th>Country</th><th>Fit / 10</th><th>Application</th><th>Status</th><th>Notes</th></tr></thead><tbody id="rows"></tbody></table></div><footer>Vacancy dates and links are inherited from the shortlist, not newly verified. Unknown deadlines are listed last. Fit scores are subjective. Changes stay in this browser; export a backup to transfer them. New published vacancies will appear here after the site is redeployed. Past deadlines are retained for application history.</footer></main><dialog id="modal"><form id="newjob"><h2>Add vacancy</h2><label>Employer<input name="employer" required></label><label>Position<input name="role" required></label><label>Country<input name="country" required></label><label>Sector<select name="sector"><option>Academic</option><option>Industry</option></select></label><label>Deadline<input name="deadline" type="date"></label><label>Fit / 10<input name="fit" type="number" min="0" max="10" step="0.1" value="8"></label><label>Application URL<input name="url" type="url" required></label><button>Save vacancy</button> <button type="button" onclick="modal.close()">Cancel</button></form></dialog><script type="application/json" id="jobData">
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-24",
   "jobs": [
     {
       "id": "1",
@@ -514,6 +514,84 @@
       "url": "https://bioversityinternational.zohorecruit.eu/jobs/Careers/11911000017151120",
       "focus": "Montpellier; RFP500637; indexed last week, exact posting date unconfirmed; plant genomics, pathogen interactions and AI-assisted analysis; six months, EUR 3273.50/month; French work authorization required; deadline today, closing hour unconfirmed.",
       "sector": "Academic",
+      "status": "Unconfirmed",
+      "notes": ""
+    },
+    {
+      "id": "40",
+      "employer": "CRAG",
+      "role": "Postdoctoral Researcher – Epigenetics and Plant Development",
+      "country": "Spain",
+      "deadline": "",
+      "fit": 9.7,
+      "url": "https://crag.factorial.com/job_posting/postdoctoral-researcher-ref-57-2026-339456",
+      "focus": "Cerdanyola del Vallès; ref 57/2026; posting date and deadline unconfirmed; Arabidopsis GRNs, RNA-seq, ATAC-seq, forward genetics.",
+      "sector": "Academic",
+      "status": "Unconfirmed",
+      "notes": ""
+    },
+    {
+      "id": "41",
+      "employer": "Czech Academy of Sciences – Institute of Botany",
+      "role": "Postdoc – Bioinformatics and Multi-omics, Plant Adaptation to Climate Change",
+      "country": "Czechia",
+      "deadline": "",
+      "fit": 9.5,
+      "url": "https://www.ibot.cas.cz/popekol/postdoc-position-in-bioinformatics-and-multi-omics-plant-adaptation-to-climate-change/",
+      "focus": "Průhonice; posting date unconfirmed; rolling applications, first review 22 Jan 2027; contract through at least Dec 2028; PlantClim.",
+      "sector": "Academic",
+      "status": "Unconfirmed",
+      "notes": ""
+    },
+    {
+      "id": "42",
+      "employer": "Forschungszentrum Jülich",
+      "role": "Postdoctoral Researcher in AI-Driven Peptide Design for Sustainable Crop Protection",
+      "country": "Germany",
+      "deadline": "2027-01-17",
+      "fit": 8.8,
+      "url": "https://www.fz-juelich.de/en/careers/jobs/2026T-0961",
+      "focus": "Jülich; ref 2026T-0961; official page modified 18 Dec 2026; up to five years, 39 h/week, E13; protein AI/ML experience required; apply promptly.",
+      "sector": "Academic",
+      "status": "Unconfirmed",
+      "notes": ""
+    },
+    {
+      "id": "43",
+      "employer": "CRAG",
+      "role": "Postdoctoral Researcher – Rosaceae Genetics and Genomics",
+      "country": "Spain",
+      "deadline": "",
+      "fit": 8.2,
+      "url": "https://crag.factorial.com/job_posting/postdoctoral-researcher-ref-56-2026-338854",
+      "focus": "Cerdanyola del Vallès; ref 56/2026; dates unconfirmed; crop wild relatives, phenotyping, pangenomics and web resources; fruit tree, perennial or crop wild relative experience required.",
+      "sector": "Academic",
+      "status": "Unconfirmed",
+      "notes": ""
+    },
+    {
+      "id": "44",
+      "employer": "Syngenta",
+      "role": "Research Biology Data Governance Lead",
+      "country": "Switzerland",
+      "deadline": "",
+      "fit": 8,
+      "url": "https://jobs.syngenta.com/job/744000167402629",
+      "focus": "Stein; posted 16 Dec 2026; permanent; FAIR research data, metadata and scientific workflows; leadership rather than bench research.",
+      "sector": "Industry",
+      "status": "Unconfirmed",
+      "notes": ""
+    },
+    {
+      "id": "45",
+      "employer": "Syngenta (contract workforce)",
+      "role": "Discovery Biology Research Scientist",
+      "country": "UK",
+      "deadline": "",
+      "fit": 8,
+      "url": "https://syngenta.willhire.co/jobs/126515-discovery-biology-research-scientist",
+      "focus": "Bracknell; posted 11 Dec 2026; 51 weeks; microbial cultivation and pathogen assays; BSc/MSc and around four years lab experience; contractor role.",
+      "sector": "Industry",
       "status": "Unconfirmed",
       "notes": ""
     }

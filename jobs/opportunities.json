@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "jobs": [
+    {
+      "employer": "Linköping University",
+      "role": "Postdoc in AI for protein structure prediction",
+      "country": "Sweden",
+      "deadline": "2027-01-18",
+      "url": "https://liu.se/en/work-at-liu/vacancies/30367",
+      "sector": "Academic",
+      "level": "Job",
+      "small": false,
+      "detail": "Linköping, Sweden. Two-year position. PhD in bioinformatics, computer science, structural biology or a related field."
+    },
+    {
+      "employer": "Bayer",
+      "role": "Intern Breeding R&D Field Testing – Borken",
+      "country": "Germany",
+      "deadline": "",
+      "url": "https://jobs.bayer.com/de/intern-breeding-r-d-field-testing-borken-de-all-genders/job/JR10002881",
+      "sector": "Industry",
+      "level": "Internship",
+      "small": false,
+      "detail": "Borken, Germany. Start around April 2027 for at least six months. Enrolled BSc or MSc students in agricultural sciences or related fields. German, English and a category B driving licence required."
+    },
     {
       "employer": "University of York and partners",
       "role": "Funded PhD programme – Plant BioDesign",

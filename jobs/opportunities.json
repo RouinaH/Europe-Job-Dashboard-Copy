@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "jobs": [
+    {
+      "employer": "Bayer",
+      "role": "Plant Pathology Internship – Strawberry",
+      "country": "United Kingdom",
+      "deadline": "",
+      "url": "https://jobs.bayer.com/de/plant-pathology-internship-strawberry/job/JR10002383",
+      "sector": "Industry",
+      "level": "Internship",
+      "small": false,
+      "detail": "East Malling, Kent, May–October 2027. Recent MSc graduates or postgraduate students in plant science, microbiology or related fields. £27,000 pro rata."
+    },
+    {
+      "employer": "Staphyt",
+      "role": "Internship – Field Agronomist Assistant",
+      "country": "Germany",
+      "deadline": "",
+      "url": "https://careers.staphyt.com/en/jobs/8640777-internship-field-agronomist-assistant",
+      "sector": "Industry",
+      "level": "Internship",
+      "small": false,
+      "detail": "Merdingen, May–August 2027. Students with a category B driving licence, MS Office experience and English or German skills."
+    },
     {
       "employer": "Linköping University",
       "role": "Postdoc in AI for protein structure prediction",

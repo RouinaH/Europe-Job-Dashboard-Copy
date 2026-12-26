@@ -1,6 +1,39 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "jobs": [
+    {
+      "employer": "University of Oxford",
+      "role": "Senior Bioinformatics Research Software Engineer",
+      "country": "United Kingdom",
+      "deadline": "2027-01-11",
+      "url": "https://www.jobs.service.gov.uk/jobs/6b22855dbd563bc116201ae5?megaMenuOpen=true",
+      "sector": "Academic",
+      "level": "Job",
+      "small": false,
+      "detail": "Headington, hybrid. Full-time, 12 months. Relevant PhD and WDL or Nextflow experience required. Apply before noon UK time, reference 190527."
+    },
+    {
+      "employer": "University of Glasgow",
+      "role": "Bioinformatician",
+      "country": "United Kingdom",
+      "deadline": "2027-01-13",
+      "url": "https://www.jobs.gla.ac.uk/job/bioinformatician-6118880",
+      "sector": "Academic",
+      "level": "Job",
+      "small": false,
+      "detail": "Glasgow. Omics analysis and clinical research pipelines. Relevant degree or equivalent and practical omics expertise required. Closes at 23:45 UK time."
+    },
+    {
+      "employer": "Bayer",
+      "role": "Molecular Biology Intern",
+      "country": "Netherlands",
+      "deadline": "",
+      "url": "https://jobs.bayer.com/de/molecular-biology-intern/job/JR10004413",
+      "sector": "Industry",
+      "level": "Internship",
+      "small": false,
+      "detail": "Bergschenhoek. Paid seed research internship for MSc or fourth-year HBO students in molecular biology, biotechnology or related fields. At least four days per week for six months or more."
+    },
     {
       "employer": "Bayer",
       "role": "Plant Pathology Internship – Strawberry",

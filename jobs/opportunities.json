@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "jobs": [
+    {
+      "employer": "Bayer",
+      "role": "Intern Breeding R&D Field Testing – Künzing",
+      "country": "Germany",
+      "deadline": "",
+      "url": "https://jobs.bayer.com/de/intern-breeding-r-d-field-testing-k%C3%BCnzing-de-all-genders/job/JR10001279",
+      "sector": "Industry",
+      "level": "Internship",
+      "small": false,
+      "detail": "Künzing. Start around April 2027 for at least six months. Enrolled BSc or MSc students in agricultural sciences or related fields. German, English, category B driving licence and willingness to obtain a UAV licence required."
+    },
+    {
+      "employer": "Syngenta Seeds France",
+      "role": "Internship – Melon variety trials and digital phenotyping",
+      "country": "France",
+      "deadline": "",
+      "url": "https://jobs.smartrecruiters.com/SyngentaGroup/744000167876855",
+      "sector": "Industry",
+      "level": "Internship",
+      "small": false,
+      "detail": "Angers. Three to four months starting June or July 2027. Agriculture, agronomy or science students with intermediate English and a category B driving licence."
+    },
     {
       "employer": "University of Oxford",
       "role": "Senior Bioinformatics Research Software Engineer",

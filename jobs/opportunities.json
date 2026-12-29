@@ -1,6 +1,39 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "jobs": [
+    {
+      "employer": "Bayer",
+      "role": "Seed Production Specialist – Peyrehorade (MSc-level job)",
+      "country": "France",
+      "deadline": "",
+      "url": "https://jobs.bayer.com/fr/sp%C3%A9cialiste-production-de-semences-f-h-nb-peyrehorade/job/JR10002412",
+      "sector": "Industry",
+      "level": "MSc",
+      "small": false,
+      "detail": "Peyrehorade, permanent graduate job. Bac+5 in agronomy or a related science, advanced English and ideally 3–5 years in agriculture."
+    },
+    {
+      "employer": "Bayer",
+      "role": "Seeds Product Development Scientist",
+      "country": "France",
+      "deadline": "",
+      "url": "https://jobs.bayer.com/fr/seeds-product-development-scientist-f-h-nb-toury-boissay-28/job/JR10002396",
+      "sector": "Industry",
+      "level": "Job",
+      "small": false,
+      "detail": "Toury/Boissay, permanent precision breeding role. PhD with breeding programme leadership or Bac+5 with 6+ years of relevant experience. Fluent English."
+    },
+    {
+      "employer": "Bayer",
+      "role": "Agronomic Seed Production Specialist – Toury",
+      "country": "France",
+      "deadline": "",
+      "url": "https://jobs.bayer.com/fr/sp%C3%A9cialiste-en-production-de-semences-agronomiques-f-h-nb-toury-boissay-28/job/JR10000168",
+      "sector": "Industry",
+      "level": "Job",
+      "small": false,
+      "detail": "Toury/Boissay, fixed-term. Agricultural Bac+5 with 2–3 years of experience or agricultural Bac+3 with 5+ years. French and English at least B2."
+    },
     {
       "employer": "Syngenta Seeds France",
       "role": "MSc internship – Bioinformatics for pangenomes and phenotype analysis",

@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "jobs": [
+    {
+      "employer": "INRAE",
+      "role": "MSc internship – GIS analysis of protected areas for wild relatives of cereals and flax",
+      "country": "France",
+      "deadline": "2027-02-15",
+      "url": "https://jobs.inrae.fr/ot-31243",
+      "sector": "Academic",
+      "level": "MSc",
+      "small": false,
+      "detail": "Montpellier. Six months from 1 April 2027. Master 2 or final-year engineering students in ecology, agronomy, geomatics or related fields. QGIS and R experience welcome."
+    },
     {
       "employer": "Biomathematics and Statistics Scotland / James Hutton Institute",
       "role": "Funded PhD – Haplotype variation and performance prediction in polyploid potato",

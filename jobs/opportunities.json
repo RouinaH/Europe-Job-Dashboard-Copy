@@ -1,6 +1,83 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "jobs": [
+    {
+      "employer": "Swedish University of Agricultural Sciences",
+      "role": "Researcher in plant breeding, genomics and crop adaptation to northern environments",
+      "country": "Sweden",
+      "deadline": "2027-01-05",
+      "url": "https://www.slu.se/en/about-slu/work-at-slu/jobs-and-vacancies/forskare3/",
+      "sector": "Academic",
+      "level": "Job",
+      "small": false,
+      "detail": "Alnarp. Full-time permanent role starting 15 January 2027. Relevant PhD, crop phenotyping, genomic breeding and project coordination experience required."
+    },
+    {
+      "employer": "Aarhus University",
+      "role": "Postdoc in gene editing and molecular biotechnology for maize biofortification",
+      "country": "Denmark",
+      "deadline": "2027-01-05",
+      "url": "https://www.au.dk/om/stillinger/job/postdoc-in-gene-editing-and-molecular-biotechnology-for-biofortification-of-maize-at-department-of-agroecology-aarhus-university",
+      "sector": "Academic",
+      "level": "Job",
+      "small": false,
+      "detail": "Flakkebjerg, Slagelse. April 2027 to March 2030. Relevant plant science or molecular biology PhD. Apply by 23:59 CET. ID 173984."
+    },
+    {
+      "employer": "Heinrich Heine University Düsseldorf",
+      "role": "Funded PhD 1 – Algal-bacterial consortia for EPA production",
+      "country": "Germany",
+      "deadline": "",
+      "url": "https://www.qtb.hhu.de/fileadmin/redaktion/Fakultaeten/Mathematisch-Naturwissenschaftliche_Fakultaet/Biologie/Institute/Quant-Theo-Biologie/Projekt_Ellen/PhD1_en.pdf",
+      "sector": "Academic",
+      "level": "PhD",
+      "small": false,
+      "detail": "Düsseldorf. PhycoDesign, starting 1 July 2027. TV-L E13, 65% for three years. MSc in biology, biotechnology, marine sciences or similar."
+    },
+    {
+      "employer": "Heinrich Heine University Düsseldorf",
+      "role": "Funded PhD 2 – Mechanisms of algal-bacterial interactions",
+      "country": "Germany",
+      "deadline": "",
+      "url": "https://www.qtb.hhu.de/fileadmin/redaktion/Fakultaeten/Mathematisch-Naturwissenschaftliche_Fakultaet/Biologie/Institute/Quant-Theo-Biologie/Projekt_Ellen/PhD2_en.pdf",
+      "sector": "Academic",
+      "level": "PhD",
+      "small": false,
+      "detail": "Düsseldorf. PhycoDesign, starting 1 July 2027. TV-L E13, 65% for three years. MSc in biology, plant sciences or similar."
+    },
+    {
+      "employer": "Heinrich Heine University Düsseldorf",
+      "role": "Funded PhD 3 – Causal time-series analysis and open-source software for microbial consortia",
+      "country": "Germany",
+      "deadline": "",
+      "url": "https://www.qtb.hhu.de/fileadmin/redaktion/Fakultaeten/Mathematisch-Naturwissenschaftliche_Fakultaet/Biologie/Institute/Quant-Theo-Biologie/Projekt_Ellen/PhD3_en.pdf",
+      "sector": "Academic",
+      "level": "PhD",
+      "small": false,
+      "detail": "Düsseldorf. PhycoDesign, starting 1 July 2027. TV-L E13, 65% for three years. MSc in a quantitative field or quantitative biology. Python or R and Git required."
+    },
+    {
+      "employer": "Heinrich Heine University Düsseldorf",
+      "role": "Postdoc – Microalgal cultivation and scale-up",
+      "country": "Germany",
+      "deadline": "",
+      "url": "https://www.qtb.hhu.de/fileadmin/redaktion/Fakultaeten/Mathematisch-Naturwissenschaftliche_Fakultaet/Biologie/Institute/Quant-Theo-Biologie/Projekt_Ellen/PostDoc_en.pdf",
+      "sector": "Academic",
+      "level": "Job",
+      "small": false,
+      "detail": "Düsseldorf. PhycoDesign, starting 1 July 2027. TV-L E13, 100% for two years. Relevant bioscience or engineering PhD."
+    },
+    {
+      "employer": "Momentum Biotechnologies EU",
+      "role": "Computational Biologist / Bioinformatician – Proteomics",
+      "country": "Germany",
+      "deadline": "",
+      "url": "https://omicscouts.jobs.personio.de/job/1132501?language=en",
+      "sector": "Industry",
+      "level": "Job",
+      "small": false,
+      "detail": "Freising or remote, 40 hours per week. Relevant MSc or PhD, mass spectrometry proteomics and R or Python required."
+    },
     {
       "employer": "INRAE",
       "role": "MSc internship – GIS analysis of protected areas for wild relatives of cereals and flax",

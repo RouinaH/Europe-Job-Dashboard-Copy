@@ -1,6 +1,61 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "jobs": [
+    {
+      "employer": "Swedish University of Agricultural Sciences",
+      "role": "Funded PhD – Plant development",
+      "country": "Sweden",
+      "deadline": "2027-01-04",
+      "url": "https://www.slu.se/en/about-slu/work-at-slu/jobs-and-vacancies/doktorand-i-biologi2/",
+      "sector": "Academic",
+      "level": "PhD",
+      "small": false,
+      "detail": "Umeå. Applicants need 90 credits in biology-related subjects including a degree project and 30 advanced credits, or equivalent."
+    },
+    {
+      "employer": "Swedish University of Agricultural Sciences",
+      "role": "Funded PhD – Linking stem nitrogen homeostasis to tree growth",
+      "country": "Sweden",
+      "deadline": "2027-01-12",
+      "url": "https://www.slu.se/en/about-slu/work-at-slu/jobs-and-vacancies/doktorand-i-vaxtbiologi/",
+      "sector": "Academic",
+      "level": "PhD",
+      "small": false,
+      "detail": "Umeå. Four years. Relevant MSc or equivalent, plant research experience, statistics and strong English required."
+    },
+    {
+      "employer": "Swedish University of Agricultural Sciences",
+      "role": "Postdoc – Restoration of arable plant communities for pollinators",
+      "country": "Sweden",
+      "deadline": "2027-01-18",
+      "url": "https://www.slu.se/en/about-slu/work-at-slu/jobs-and-vacancies/postdoktor-restaurering-av-ograssamhallen-for-pollinatorer/",
+      "sector": "Academic",
+      "level": "Job",
+      "small": false,
+      "detail": "Uppsala. Two years starting 15 March 2027 or by agreement. PhD in ecology, agricultural entomology, environmental science, agronomy or equivalent."
+    },
+    {
+      "employer": "Syngenta",
+      "role": "Breeding internship – Lettuce variety trials",
+      "country": "Spain",
+      "deadline": "",
+      "url": "https://jobs.syngenta.com/job/744000167465210",
+      "sector": "Industry",
+      "level": "Internship",
+      "small": false,
+      "detail": "Murcia. February–July 2027, five hours each morning. Final-year undergraduate or master’s students in agronomy, biotechnology or plant genetics with a university internship agreement."
+    },
+    {
+      "employer": "Syngenta",
+      "role": "MSc internship – Pipeline data science",
+      "country": "Netherlands",
+      "deadline": "",
+      "url": "https://jobs.syngenta.com/job/744000167175266",
+      "sector": "Industry",
+      "level": "MSc",
+      "small": false,
+      "detail": "Enkhuizen. For data science master’s students enrolled in the Netherlands. Develop a research data pipeline using database and software engineering skills."
+    },
     {
       "employer": "Swedish University of Agricultural Sciences",
       "role": "Researcher in plant breeding, genomics and crop adaptation to northern environments",
